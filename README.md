@@ -1,2 +1,2 @@
-# oneiros
+# Oneiros
 Find your dream job.
